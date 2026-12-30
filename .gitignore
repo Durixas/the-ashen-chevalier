@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*.zip
+*.mp4
+*.mkv
+*.webm
+edit/tmp/*
+!edit/tmp/dialog/
+!edit/tmp/masks/
+edit/aux/
+edit/ram/
+edit/pix/
+edit/hd/
+edit/s/
